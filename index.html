@@ -8,15 +8,17 @@
 <style>
   /* Layout: an engineer's datasheet. Each project is a spec entry led by its headline figure, with bench photos under the spec. */
   :root {
-    --bg: #fbf8f9;
-    --surface: #ffffff;
-    --ink: #171417;
-    --muted: #6f666c;
-    --line: #eadde3;
-    --accent: #d6336c;
-    --accent-soft: #fff0f5;
-    --accent-ink: #a42855;
-    --scrim: rgba(23, 20, 23, .88);
+    --bg: #fbf6f4;          /* 页白 */
+    --surface: #fffcfb;     /* 纸白 */
+    --ink: #161211;         /* 墨 */
+    --muted: #6b5340;       /* 古金 */
+    --line: #efe1dc;        /* 粉米 */
+    --accent: #a23556;      /* 深玫 */
+    --accent-soft: #f3d0d8; /* 浅玫 */
+    --accent-ink: #a23556;
+    --gold: #a07a40;        /* 金 */
+    --focus: #2a8a55;
+    --scrim: rgba(22, 18, 17, .9);
 
     --font-body: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", system-ui, sans-serif;
     --font-figure: "DIN Condensed", "Bahnschrift", "Arial Narrow", "Roboto Condensed", sans-serif;
@@ -30,28 +32,32 @@
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-      --bg: #141113;
-      --surface: #1c181b;
-      --ink: #f3edf0;
-      --muted: #a99da3;
-      --line: #342c31;
-      --accent: #f06595;
-      --accent-soft: #351c27;
-      --accent-ink: #f7a1bf;
-      --scrim: rgba(8, 6, 8, .92);
+      --bg: #161211;
+      --surface: #261e1d;
+      --ink: #fbf6f4;
+      --muted: #b3a39d;
+      --line: #3e3534;
+      --accent: #d45d7a;
+      --accent-soft: #3a2129;
+      --accent-ink: #f3d0d8;
+      --gold: #e0c9a0;
+      --focus: #2a8a55;
+      --scrim: rgba(10, 8, 8, .92);
       color-scheme: dark;
     }
   }
   :root[data-theme="dark"] {
-    --bg: #141113;
-    --surface: #1c181b;
-    --ink: #f3edf0;
-    --muted: #a99da3;
-    --line: #342c31;
-    --accent: #f06595;
-    --accent-soft: #351c27;
-    --accent-ink: #f7a1bf;
-    --scrim: rgba(8, 6, 8, .92);
+    --bg: #161211;
+    --surface: #261e1d;
+    --ink: #fbf6f4;
+    --muted: #b3a39d;
+    --line: #3e3534;
+    --accent: #d45d7a;
+    --accent-soft: #3a2129;
+    --accent-ink: #f3d0d8;
+    --gold: #e0c9a0;
+    --focus: #2a8a55;
+    --scrim: rgba(10, 8, 8, .92);
     color-scheme: dark;
   }
 
@@ -74,9 +80,9 @@
     display: grid;
     gap: 72px;
   }
-  a { color: inherit; }
+  a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; }
   a:focus-visible, button:focus-visible {
-    outline: 2px solid var(--accent);
+    outline: 2px solid var(--focus);
     outline-offset: 3px;
     border-radius: 3px;
   }
@@ -146,7 +152,7 @@
     font-size: var(--step-3);
     font-weight: 700;
     line-height: 1;
-    color: var(--accent);
+    color: var(--gold);
     font-variant-numeric: tabular-nums;
   }
   .figures span { color: var(--muted); font-size: 0.85rem; }
@@ -368,7 +374,7 @@
     cursor: zoom-out;
   }
   .viewer img { max-width: 100%; max-height: 82vh; border-radius: 6px; }
-  .viewer p { font-family: var(--font-mono); font-size: 0.8rem; color: #f3edf0; text-align: center; }
+  .viewer p { font-family: var(--font-mono); font-size: 0.8rem; color: #fbf6f4; text-align: center; }
 
   @media (max-width: 860px) {
     .index { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -599,7 +605,7 @@
       <li><span class="part">STM32</span><span>自动化手柄，让宝可梦游戏自动孵蛋</span></li>
       <li><span class="part">OpenWRT</span><span>家庭网络与远程 AI 推理节点，本地部署 GLM 5.3 Flash、DeepSeek V4.1 Flash</span><figure class="shot"><button type="button"><img src="img/server-room.webp" width="1200" height="1600" alt="自建的多显卡推理服务器机架" loading="lazy"></button></figure></li>
       <li><span class="part">OCR</span><span>识别游戏画面，《我的世界》7 × 24 小时自动钓鱼直播</span></li>
-      <li><span class="part">MIRROR</span><span>运营上海大学开源社区镜像站</span></li>
+      <li><span class="part">MIRROR</span><span>运营<a href="https://space.bilibili.com/260088" target="_blank" rel="noreferrer">上海大学开源社区</a>镜像站，服务全校师生</span></li>
     </ul>
   </section>
 
@@ -610,7 +616,8 @@
     <div class="site">
       <figure class="shot"><button type="button"><img src="img/tesla.webp" width="1600" height="1200" alt="特斯拉 Infotainment 工位，桌上的车机屏" loading="lazy"></button><figcaption>特斯拉 · 2020 – 2021</figcaption></figure>
       <figure class="shot"><button type="button"><img src="img/shenbao-team.webp" width="1600" height="1200" alt="深豹智能实验室" loading="lazy"></button><figcaption>深豹智能 · 2021 – 2024</figcaption></figure>
-      <figure class="shot"><button type="button"><img src="img/office.webp" width="1600" height="1200" alt="周典的科技办公室工作台" loading="lazy"></button><figcaption>周典的科技 · 办公室</figcaption></figure>    </div>
+      <figure class="shot"><button type="button"><img src="img/office.webp" width="1600" height="1200" alt="周典的科技办公室工作台" loading="lazy"></button><figcaption>周典的科技 · 办公室</figcaption></figure>
+    </div>
   </section>
 
   <section class="section" aria-labelledby="timeline-title">
@@ -623,7 +630,7 @@
       <div class="row"><time>2021.12 – 2024.01</time><div><b>深豹智能（后更名宇逸无界）</b> <span>· 联合创始人</span></div></div>
       <div class="row"><time>2021.07 – 2021.11</time><div><b>森亿智能</b> <span>· 架构师</span></div></div>
       <div class="row"><time>2020.06 – 2021.06</time><div><b>特斯拉 Tesla</b> <span>· 实习工程师 · Infotainment</span></div></div>
-      <div class="row"><time>2017 – 2021</time><div><b>上海大学</b> <span>· 计算机科学与技术 · 开源社区负责人 2018–2020</span></div></div>
+      <div class="row"><time>2017 – 2021</time><div><b>上海大学</b> <span>· 计算机科学与技术 · <a href="https://space.bilibili.com/260088" target="_blank" rel="noreferrer">开源社区</a>负责人 2018–2020</span></div></div>
     </div>
   </section>
 
