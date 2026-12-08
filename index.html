@@ -81,6 +81,21 @@
     gap: 72px;
   }
   a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  a.ext { color: var(--accent); font-weight: 600; margin-inline: 2px; }
+  a.ext span {
+    display: inline-block;
+    margin-left: 4px;
+    padding: 0 5px;
+    border-radius: 3px;
+    background: var(--accent-soft);
+    color: var(--accent-ink);
+    font-family: var(--font-mono);
+    font-size: 0.72em;
+    font-weight: 600;
+    line-height: 1.6;
+    vertical-align: 1px;
+  }
+  a.ext:hover span { background: var(--accent); color: var(--surface); }
   a:focus-visible, button:focus-visible {
     outline: 2px solid var(--focus);
     outline-offset: 3px;
@@ -605,7 +620,7 @@
       <li><span class="part">STM32</span><span>自动化手柄，让宝可梦游戏自动孵蛋</span></li>
       <li><span class="part">OpenWRT</span><span>家庭网络与远程 AI 推理节点，本地部署 GLM 5.3 Flash、DeepSeek V4.1 Flash</span><figure class="shot"><button type="button"><img src="img/server-room.webp" width="1200" height="1600" alt="自建的多显卡推理服务器机架" loading="lazy"></button></figure></li>
       <li><span class="part">OCR</span><span>识别游戏画面，《我的世界》7 × 24 小时自动钓鱼直播</span></li>
-      <li><span class="part">MIRROR</span><span>运营<a href="https://space.bilibili.com/260088" target="_blank" rel="noreferrer">上海大学开源社区</a>镜像站，服务全校师生</span></li>
+      <li><span class="part">MIRROR</span><span>运营<a class="ext" href="https://space.bilibili.com/260088" target="_blank" rel="noreferrer">上海大学开源社区<span>B站 ↗</span></a>镜像站，服务全校师生</span></li>
     </ul>
   </section>
 
@@ -630,7 +645,7 @@
       <div class="row"><time>2021.12 – 2024.01</time><div><b>深豹智能（后更名宇逸无界）</b> <span>· 联合创始人</span></div></div>
       <div class="row"><time>2021.07 – 2021.11</time><div><b>森亿智能</b> <span>· 架构师</span></div></div>
       <div class="row"><time>2020.06 – 2021.06</time><div><b>特斯拉 Tesla</b> <span>· 实习工程师 · Infotainment</span></div></div>
-      <div class="row"><time>2017 – 2021</time><div><b>上海大学</b> <span>· 计算机科学与技术 · <a href="https://space.bilibili.com/260088" target="_blank" rel="noreferrer">开源社区</a>负责人 2018–2020</span></div></div>
+      <div class="row"><time>2017 – 2021</time><div><b>上海大学</b> <span>· 计算机科学与技术 · <a class="ext" href="https://space.bilibili.com/260088" target="_blank" rel="noreferrer">开源社区<span>B站 ↗</span></a>负责人 2018–2020</span></div></div>
     </div>
   </section>
 
