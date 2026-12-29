@@ -62,6 +62,7 @@
   }
 
   * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
   body {
     margin: 0;
     background: var(--bg);
@@ -332,7 +333,7 @@
   /* On site */
   .site {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 16px;
   }
   .site .shot img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
@@ -393,7 +394,6 @@
 
   @media (max-width: 860px) {
     .index { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .site { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   @media (max-width: 680px) {
     .wrap { gap: 56px; padding-block: 36px 56px; }
@@ -421,7 +421,7 @@
   <header class="hero">
     <div class="label">Engineer · Founder · Shanghai</div>
     <h1>周典</h1>
-    <p class="thesis">软硬件工程师，两次创业。从固件、电路、电机到大模型，我把想法做成<em>能上手的东西</em>：灵巧手、声学定位、视觉检测、AI 硬件和 Agent 平台。</p>
+    <p class="thesis">软硬件工程师，曾在<em>特斯拉 Tesla</em> 实习一年，参与车机 Infotainment 开发，此后两次创业。从固件、电路、电机到大模型，我把想法做成<em>能上手的东西</em>：灵巧手、声学定位、视觉检测、AI 硬件和 Agent 平台。</p>
     <div class="contact">
       <span>zhoudian@zhoudians.com</span>
       <button class="copy" id="copy-mail" type="button">复制邮箱</button>
@@ -450,6 +450,22 @@
     </div>
 
     <div class="sheet">
+      <article class="entry" data-tags="sw">
+        <div class="figure"><b>100+</b><span>日均闭环用户反馈条数</span></div>
+        <div class="body">
+          <h3>Tesla 车机 Infotainment</h3>
+          <div class="where">特斯拉 Tesla · 2020.06 – 2021.06</div>
+          <p>Model 3 / Y 车机音乐类应用开发，日均闭环 100+ 条用户反馈；Model X / S 地图模块 SD 卡分区与稀疏文件自动化测试；App 与 Redis 集群的国内部署。</p>
+          <dl class="spec">
+            <dt>ROLE</dt><dd>实习工程师 · Infotainment</dd>
+            <dt>CONTEXT</dt><dd>全英文协作</dd>
+          </dl>
+          <div class="shots">
+            <figure class="shot"><button type="button"><img src="img/tesla.webp" width="1600" height="1200" alt="特斯拉 Infotainment 工位，桌上的车机屏" loading="lazy"></button><figcaption>特斯拉工位与车机屏</figcaption></figure>
+          </div>
+        </div>
+      </article>
+
       <article class="entry" data-tags="hw">
         <div class="figure"><b>−50%</b><span>第一代灵巧手线束长度</span></div>
         <div class="body">
@@ -603,11 +619,6 @@
         <p>用 Yacc 为 DBA 和医生设计 ETL 专用语言，支持医院从 Oracle 等数据库迁移到 PostgreSQL。</p>
         <div class="where">森亿智能 · 架构师 · 直接向 CTO 汇报</div>
       </div>
-      <div class="card" data-tags="sw">
-        <h3>Tesla 车机 Infotainment</h3>
-        <p>Model 3 / Y 车机音乐类应用开发，日均闭环 100+ 条用户反馈；Model X / S 地图模块 SD 卡分区与稀疏文件自动化测试；App 与 Redis 集群的国内部署。</p>
-        <div class="where">特斯拉 · 实习工程师 · 全英文协作</div>
-      </div>
     </div>
   </section>
 
@@ -629,7 +640,6 @@
       <h2 id="site-title">工作现场</h2>
     </div>
     <div class="site">
-      <figure class="shot"><button type="button"><img src="img/tesla.webp" width="1600" height="1200" alt="特斯拉 Infotainment 工位，桌上的车机屏" loading="lazy"></button><figcaption>特斯拉 · 2020 – 2021</figcaption></figure>
       <figure class="shot"><button type="button"><img src="img/shenbao-team.webp" width="1600" height="1200" alt="深豹智能实验室" loading="lazy"></button><figcaption>深豹智能 · 2021 – 2024</figcaption></figure>
       <figure class="shot"><button type="button"><img src="img/office.webp" width="1600" height="1200" alt="周典的科技办公室工作台" loading="lazy"></button><figcaption>周典的科技 · 办公室</figcaption></figure>
     </div>
