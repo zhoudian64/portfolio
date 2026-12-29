@@ -279,6 +279,7 @@
     text-decoration-color: var(--accent);
     text-underline-offset: 4px;
   }
+  .outs { display: flex; flex-wrap: wrap; gap: 6px 20px; }
   .entry .shots {
     display: flex;
     flex-wrap: wrap;
@@ -404,6 +405,7 @@
     .entry .figure b { font-size: 2.8rem; }
     .entry .shots { display: grid; grid-template-columns: minmax(0, 1fr); }
     .entry .shots img { width: 100%; height: auto; }
+    .entry .shots.phone { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .index { grid-template-columns: minmax(0, 1fr); }
     .builds li { grid-template-columns: minmax(0, 1fr); gap: 4px; }
     .builds .shot img { width: 100%; height: auto; aspect-ratio: 4 / 3; }
@@ -462,6 +464,28 @@
           </dl>
           <div class="shots">
             <figure class="shot"><button type="button"><img src="img/tesla.webp" width="1600" height="1200" alt="特斯拉 Infotainment 工位，桌上的车机屏" loading="lazy"></button><figcaption>特斯拉工位与车机屏</figcaption></figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="entry" data-tags="sw">
+        <div class="figure"><b>3 端</b><span>iPhone / iPad、Mac、Windows</span></div>
+        <div class="body">
+          <h3><a href="https://www.zhoudians.com/soundbridge" target="_blank" rel="noreferrer">SoundBridge</a> · 一副耳机，同时听电脑和手机</h3>
+          <div class="where">周典的（上海）科技有限公司 · 2026.12 上架 App Store</div>
+          <p>耳机只连 iPhone，Mac 和 Windows 电脑的声音通过局域网加密传到手机，和手机自己的声音一起播放。一台电脑也可以同时发给多台 iPhone 和 iPad，和朋友一起听。</p>
+          <dl class="spec">
+            <dt>STACK</dt><dd>Swift · C# · 局域网音频传输</dd>
+            <dt>OPEN</dt><dd>电脑端与传输协议以 MIT 许可证开源</dd>
+          </dl>
+          <div class="outs">
+            <a class="out" href="https://www.zhoudians.com/soundbridge" target="_blank" rel="noreferrer">产品主页 ↗</a>
+            <a class="out" href="https://apps.apple.com/app/id6851808853" target="_blank" rel="noreferrer">App Store（中国大陆暂未上架）↗</a>
+            <a class="out" href="https://github.com/zhoudians/SoundBridge" target="_blank" rel="noreferrer">GitHub ↗</a>
+          </div>
+          <div class="shots phone">
+            <figure class="shot"><button type="button"><img src="img/soundbridge.webp" width="736" height="1600" alt="SoundBridge 主界面：耳机连着 iPhone，正在播放 MacBook Pro 的声音" loading="lazy"></button><figcaption>电脑声音传到手机</figcaption></figure>
+            <figure class="shot"><button type="button"><img src="img/soundbridge-multi.webp" width="736" height="1600" alt="SoundBridge Pro 同时播放两台电脑的声音，分别调节音量" loading="lazy"></button><figcaption>Pro：多台电脑同时播放</figcaption></figure>
           </div>
         </div>
       </article>
